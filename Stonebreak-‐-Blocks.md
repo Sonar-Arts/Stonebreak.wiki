@@ -32,7 +32,7 @@ Each block in Stonebreak has the following properties:
 | Water | 8 | ❌ | ❌ | 0.0 | Water block that acts as a source of flowing water |
 | Snowy Dirt | 18 | ✅ | ✅ | 1.0 | Base block for colder biomes |
 | Ice | 21 | ✅ | ✅ | 2.0 | Frozen water that generates on the surface of the snow biome |
-| Snow | 22 | / | ✅ | 0.1 | Layered snow block that can stack up to 8 layers |
+| Snow | 22 | ✅ | ✅ | 0.1 | Layered snow block that can stack up to 8 layers |
 
 ### Stone Variants
 
