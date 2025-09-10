@@ -37,7 +37,7 @@ Each block in Stonebreak has the following properties:
 |-------|----|-------|-----------|----------|-------------|-------------|
 | Sandstone | 14 | Yes | Yes | 5.0 | No | Below sand in deserts |
 | Red Sandstone | 15 | Yes | Yes | 5.0 | No | Below red sand in red deserts |
-| Cobblestone | 29 | Yes | Yes | 4.0 | No | Rough cut stone |
+| Cobblestone | 29 | Yes | Yes | 4.0 | No | Obtained when breaking stone |
 | Magma | 12 | Yes | Yes | 10.0 | No | Hot igneous rock deep underground |
 
 ### Ores
