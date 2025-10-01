@@ -26,11 +26,11 @@ During lateral flow, water equalizes across horizontal tiles by gradually weaken
 
 
 ### Flow Examples
-<img width="938" height="666" alt="Screenshot 2025-10-01 094637" src="https://github.com/user-attachments/assets/da8862d0-c89b-474e-b21b-48a0a61e2d74" />
+<img width="938" height="667" alt="Screenshot 2025-10-01 094637" src="https://github.com/user-attachments/assets/da8862d0-c89b-474e-b21b-48a0a61e2d74" />
 
 _As shown, the max water flow from a single water source._
 
-<img width="1514" height="902" alt="image" src="https://github.com/user-attachments/assets/6783a04a-cd75-4914-90d4-3d58a6e12b54" />
+<img width="938" height="667" alt="image" src="https://github.com/user-attachments/assets/6783a04a-cd75-4914-90d4-3d58a6e12b54" />
 
 _As shown, water causing utter chaos on a landscape_
 
