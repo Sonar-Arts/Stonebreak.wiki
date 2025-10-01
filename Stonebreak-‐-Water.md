@@ -38,8 +38,7 @@ _As shown, water flowing down multiple steps. Causing utter chaos as it flows_
 
 **Placement**
 
-Currently, the player spawns with 5 water blocks that can be placed. Water cannot be collected, but buckets are going to be implemented as of Issue #16
-- It is advised to plan placement carefully at this time.
+Currently, the player spawns with 5 water blocks that can be placed. Water can also be collected with any unfilled water bucket.
 - Water can also break non-solid blocks such as flowers. So keep this in mind when placing.
 
 **Building Underwater**
@@ -76,7 +75,6 @@ The water rendering system includes a performance optimization option to disable
 
 
 ### Planned Features
-- **Buckets** (Issue #16): Collect, transport, and pour water
 - **Breath System**
 - **Ambient Effects and Sounds**
 
