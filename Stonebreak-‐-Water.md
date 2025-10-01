@@ -25,10 +25,14 @@ Water follows a two-stage priority system that mimics natural water behavior. Th
 During lateral flow, water equalizes across horizontal tiles by gradually weakening as it moves away from the source. Each tile away from the source increases the level value by 1, representing diminishing flow strength. This natural gradient prevents infinite spreading. Flow automatically stops when it reaches level 7, the minimum sustainable flow strength. When water encounters a downward path during horizontal spreading, it resets to source level (0) and resumes its downward priority. Multiple sources flowing together will merge at their strongest (lowest) level value.
 
 
-### Flow Example
+### Flow Examples
 <img width="938" height="666" alt="Screenshot 2025-10-01 094637" src="https://github.com/user-attachments/assets/da8862d0-c89b-474e-b21b-48a0a61e2d74" />
 
 _As shown, the max water flow from a single water source._
+
+<img width="1514" height="902" alt="image" src="https://github.com/user-attachments/assets/6783a04a-cd75-4914-90d4-3d58a6e12b54" />
+
+_As shown, water causing utter chaos on a landscape_
 
 ### Player Interaction
 
@@ -36,6 +40,7 @@ _As shown, the max water flow from a single water source._
 
 Currently, the player spawns with 5 water blocks that can be placed. Water cannot be collected, but buckets are going to be implemented as of Issue #16
 - It is advised to plan placement carefully at this time.
+- Water can also break non-solid blocks such as flowers. So keep this in mind when placing.
 
 **Building Underwater**
 
