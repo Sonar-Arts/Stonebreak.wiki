@@ -56,7 +56,7 @@ _The water overlay as shown._
 
 Water sources operate independently, each maintaining their level 0 strength regardless of nearby sources. When flows from different sources meet, they merge by selecting the strongest (lowest) level value from their neighbors. An interesting emergent behavior occurs when two or more source blocks are placed adjacent to each other—they can spontaneously generate a new source block between them, effectively creating infinite water if configured properly.
 
-<img width="1653" height="1015" alt="Screenshot 2025-10-01 092152" src="https://github.com/user-attachments/assets/a59d2477-f7d9-4a5a-9602-d5dee6841934" />
+<img width="900" height="600" alt="Screenshot 2025-10-01 092152" src="https://github.com/user-attachments/assets/a59d2477-f7d9-4a5a-9602-d5dee6841934" />
 
 _Bankrupt your local water utility company with one simple trick_
 
