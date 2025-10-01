@@ -4,7 +4,7 @@ Water is a unique block in Stonebreak that has fluid mechanics that allow it to 
 
 Water has the appearance of an opaque blue texture that is partially animated. A shader is also applied to this block to simulate water waves, which can be disabled in the quality section of the settings menu.
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/238fc3c9-87a5-4058-847a-890f1ce92d90" />
+<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/238fc3c9-87a5-4058-847a-890f1ce92d90" />
 
 _Water, in its most natural state_
 
