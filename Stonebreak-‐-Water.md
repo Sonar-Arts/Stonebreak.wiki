@@ -32,7 +32,7 @@ _As shown, the max water flow from a single water source._
 
 <img width="938" height="667" alt="image" src="https://github.com/user-attachments/assets/6783a04a-cd75-4914-90d4-3d58a6e12b54" />
 
-_As shown, water causing utter chaos on a landscape_
+_As shown, water flowing down multiple steps. Causing utter chaos as it flows_
 
 ### Player Interaction
 
