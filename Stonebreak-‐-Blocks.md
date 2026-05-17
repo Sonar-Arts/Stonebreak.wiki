@@ -50,7 +50,7 @@ Each block in Stonebreak has the following properties:
 |-------|----|-------|-----------|----------|-------------|-------------|
 | Coal Ore | 9 | Yes | Yes | 6.0 | No | Common combustible ore |
 | Iron Ore | 10 | Yes | Yes | 8.0 | No | Metallic ore |
-| Crystal | 13 | Yes | Yes | 12.0 | No | Rare crystalline material |
+| Crystal | 13 | Yes | Yes | 12.0 | No | Crystalline material |
 
 ### Wood & Trees
 
