@@ -30,6 +30,8 @@ Each block in Stonebreak has the following properties:
 | Ice | 21 | Yes | Yes | 2.0 | Yes | Transparent ice in snowy biomes |
 | Snow | 22 | No | Yes | 0.1 | Yes | Layered snow (stackable up to 8) |
 | Gravel | 30 | Yes | Yes | 1.5 | No | Loose stone aggregate |
+| Clay | 31 | Yes | Yes | 2.0 | No | Soft sediment found near water |
+| Sponge | 35 | Yes | Yes | 1.0 | No | Absorbent porous block |
 
 ### Stone Variants
 
@@ -37,7 +39,9 @@ Each block in Stonebreak has the following properties:
 |-------|----|-------|-----------|----------|-------------|-------------|
 | Sandstone | 14 | Yes | Yes | 5.0 | No | Below sand in deserts |
 | Red Sandstone | 15 | Yes | Yes | 5.0 | No | Below red sand in red deserts |
-| Cobblestone | 29 | Yes | Yes | 4.0 | No | Obtained when breaking stone |
+| Cobblestone | 29 | Yes | Yes | 4.0 | No | Rough cut stone |
+| Sand Cobblestone | 33 | Yes | Yes | 4.0 | No | Rough cut sandstone |
+| Red Sand Cobblestone | 32 | Yes | Yes | 4.0 | No | Rough cut red sandstone |
 | Magma | 12 | Yes | Yes | 10.0 | No | Hot igneous rock deep underground |
 
 ### Ores
@@ -74,6 +78,7 @@ Each block in Stonebreak has the following properties:
 |-------|----|-------|-----------|----------|-------------|-------------|
 | Rose | 16 | No | Yes | 0.1 | Yes | Decorative flower in plains |
 | Dandelion | 17 | No | Yes | 0.1 | Yes | Decorative flower in plains |
+| Wildgrass | 34 | No | Yes | 0.1 | Yes | Decorative tall grass in plains |
 
 ## Block Behavior
 
@@ -82,10 +87,10 @@ Each block in Stonebreak has the following properties:
 These blocks render faces behind them (transparent):
 - Air
 - Water
-- Leaves, Snowy Leaves, Elm Leaves
+- Leaves, Snowy Leaves, Elm Leaves (toggleable via the Leaf Transparency setting)
 - Ice
 - Snow (layered)
-- Rose, Dandelion
+- Rose, Dandelion, Wildgrass
 
 ### Partial-Height & Stackable
 
