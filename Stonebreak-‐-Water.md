@@ -50,7 +50,7 @@ Building underwater is as simple as placing a block adjacent to a solid block un
 
 Swimming in water behaves differently from normal movement. Horizontal movement speed is reduced to 11.5 blocks per second (compared to 13.5 on land), making underwater navigation about 15% slower. The jump key functions as a swim-up control—tapping it provides a small boost, while holding it continuously applies buoyancy force, allowing you to ascend steadily through the water. A subtle blue-green overlay fades in when your camera enters water, providing clear visual feedback of submersion. All other controls remain fully functional underwater, meaning you can freely build, break blocks, and interact with the world while swimming.
 
-<img width="1885" height="1046" alt="image" src="https://github.com/user-attachments/assets/7af297b9-412f-4591-847c-f610ace4548b" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/7af297b9-412f-4591-847c-f610ace4548b" />
 
 
 
