@@ -69,3 +69,38 @@ When triggered, the trap **roots** the enemy and instantly applies **2 Study sta
 - **0–1 stacks** — Strong base damage, applies a Bleed
 - **2 stacks** — Strikes the exposed weak point for bonus damage
 - **3 stacks** — Guaranteed critical hit, applies **Cripple**; if Marked Prey is below 30% HP, the Ranger dashes forward after firing to close the gap
+
+# Arcanist
+
+**Stats:** INT (Pure)
+**Role:** Backliner Spellslinger
+
+The Arcanist does not win through raw power — they win through precision. By sequencing spells across different schools of magic, they build Resonance toward explosive single-cast payoffs. Every decision in the rotation matters: what school you cast, when you hold for Overloaded, and where you plant the breach. Masters of arcane chaining, Arcanists are fragile at close range and devastating from a distance.
+
+---
+
+## Passive — Resonance
+
+Casting spells from the same school repeatedly makes subsequent casts of that school cheaper, but progressively weaker. Casting spells from different schools builds **Resonance stacks** (max 4). At maximum Resonance, the next spell cast is **Overloaded** — free, fully powered, and with enhanced bonus effects unique to that spell.
+
+---
+
+## Ability Spells
+
+### Leyline Breach
+*Conjuration — Ability Spell*
+
+Tears open a rift on the ground that pulses AoE arcane damage around it and generates a constant vortex pull toward its center. Enemies caught inside take amplified magical damage. Duration and pulse strength scale with INT.
+
+Primarily a combo-setup tool — plant the breach, pull enemies in, and pour spells into them.
+
+**Overloaded:** Zone radius expands significantly. Vortex pull intensifies sharply. Enemies caught inside on cast are rooted for 2 seconds. Pulse damage spikes. Turns a soft trap into a hard lockdown.
+
+---
+
+### Null Spike
+*Arcana — Ability Spell*
+
+Fires a concentrated bolt of arcane force at a single target. Deals INT-scaled damage and applies **Spellmarked** for 4 seconds — the target takes bonus damage from the next arcane spell that hits them. Damage increases by a flat multiplier per active Resonance stack, rewarding patience before firing.
+
+**Overloaded:** The bolt pierces through all enemies in a line, applying Spellmarked to each. Duration of Spellmarked doubles. Detonates in a radial burst on the final target.
