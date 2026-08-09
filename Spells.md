@@ -18,7 +18,7 @@ The magic of will and influence. Enchantment spells bend minds, compel behavior,
 
 ## Transmutation
 
-Magic that alters the properties of things — flesh, stone, metal, or magic itself. Transmutation spells modify stats, resistances, and fundamental characteristics of targets, allies, or the caster.
+Magic that alters the properties of things flesh, stone, metal, or magic itself. Transmutation spells modify stats, resistances, and fundamental characteristics of targets, allies, or the caster.
 
 ## Divination
 
