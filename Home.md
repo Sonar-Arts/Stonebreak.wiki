@@ -10,7 +10,7 @@ Stonebreak is a 3D voxel sandbox RPG in development by Sonar Arts.
 - [Water](Water) - Water mechanics, flow, and swimming
 - [Animals](Animals) - The animals that spawn in the world
 
-### Role Playing
+### PC Mechanics
 
 - [Classes](Classes) - The six player classes and their abilities
 - [Spells](Spells) - Magic schools and how spellcasting is planned to work
