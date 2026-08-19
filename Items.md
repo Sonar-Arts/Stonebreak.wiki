@@ -19,7 +19,7 @@ Each item in Stonebreak has the following properties:
 | ![sword](Images/Items/sword.png) Sword | `stonebreak:sword` | 1009 | 1 | Basic blade. Deals 6 damage. |
 | ![war axe](Images/Items/war_axe.png) War Axe | `stonebreak:war_axe` | 1019 | 1 | Heavy axe. Deals 4 damage. |
 | ![dagger](Images/Items/dagger.png) Dagger | `stonebreak:dagger` | 1014 | 1 | Small blade. Deals 1 damage. |
-| ![patty smacker](Images/Items/patty_smacker.png) Patty Smacker | `stonebreak:patty_smacker` | 1006 | 1 | A cooked patty used to smack enemies. |
+| ![patty smacker](Images/Items/patty_smacker.png) Patty Smacker | `stonebreak:patty_smacker` | 1006 | 1 | A bat (weapon) used to smack enemies. |
 | ![staff](Images/Items/staff.png) Staff | `stonebreak:staff` | 1015 | 1 | Magic staff for the Arcanist. |
 | ![bow](Images/Items/bow.png) Bow | `stonebreak:bow` | 1022 | 1 | Fires arrows. Has four draw states. |
 | ![arrow](Images/Items/arrow.png) Arrow | `stonebreak:arrow` | 1023 | 64 | Ammunition for the bow. |
