@@ -81,7 +81,7 @@ Wins through precision, not raw power. Sequences spells across different schools
 
 ## Passive - Resonance
 
-Casting the same school repeatedly makes later casts of that school cheaper but weaker. Casting different schools builds **Resonance stacks** (max 4). At maximum Resonance the next spell is **Overloaded**: free, fully powered, with enhanced effects unique to that spell.
+Casting the same school repeatedly makes later casts of that school cheaper but weaker. Casting different schools builds **Resonance stacks** (max 4). At maximum Resonance the next spell is **Overloaded**: an empowered variant with enhanced effects unique to that spell. Casting it consumes all stacks.
 
 ---
 
@@ -90,7 +90,7 @@ Casting the same school repeatedly makes later casts of that school cheaper but 
 ### Leyline Breach
 *Conjuration - Ability Spell*
 
-Tears open a rift on the ground that pulses AoE arcane damage and pulls enemies toward its center. Enemies inside take amplified magical damage. Duration and pulse strength scale with INT. Good for pulling enemies together before pouring in more spells.
+Tears open a rift on the ground that pulses AoE arcane damage, leaves enemies Amplified (increased magical damage), and pulls enemies toward its center. Good for gathering enemies before pouring in more spells.
 
 **Overloaded:** Zone radius expands. Vortex pull intensifies. Enemies caught on cast are rooted for 2 seconds. Pulse damage spikes.
 
@@ -99,6 +99,6 @@ Tears open a rift on the ground that pulses AoE arcane damage and pulls enemies 
 ### Null Spike
 *Arcana - Ability Spell*
 
-Fires a bolt of arcane force at one target. Deals INT-scaled damage and applies **Spellmarked** for 4 seconds. The next arcane spell to hit the target deals bonus damage. Damage increases by a flat multiplier per active Resonance stack.
+Fires a fast arcane bolt at one target. Deals damage and applies **Spellmarked**. The next arcane spell to hit the target detonates the mark for bonus damage. Damage rises with Resonance stacks at the moment of firing.
 
 **Overloaded:** The bolt pierces enemies in a line, applying Spellmarked to each. Spellmarked duration doubles. Detonates in a radial burst on the final target.

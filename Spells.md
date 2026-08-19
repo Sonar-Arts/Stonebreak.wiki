@@ -1,5 +1,7 @@
 # Magic Schools
 
+The magic school system is planned, not yet implemented. Only Arcana and Conjuration are currently referenced by classes.
+
 ## Arcana
 
 Direct damage, amplified magical output, and arcane vulnerabilities. Native school of the Arcanist.
@@ -14,7 +16,7 @@ Magic of perception, not reality. Deceives the senses, conceals, misdirects, and
 
 ## Enchantment
 
-Magic of will and influence. Bends minds, compels behavior, charms, pacifies, or breaks resolve. Where Illusion fools the senses, Enchantment reaches deeper.
+Magic of will and influence. Bends minds, compels behavior, charms, pacifies, or breaks resolve.
 
 ## Transmutation
 
@@ -22,4 +24,4 @@ Alters the properties of flesh, stone, metal, or magic. Modifies stats, resistan
 
 ## Divination
 
-Knowledge as power. Reveals hidden information, exposes weaknesses, and predicts incoming actions. Native school of the Augur.
+Knowledge as power. Reveals hidden information, exposes weaknesses, and predicts incoming actions. Intended native school of the Augur class, which is not yet implemented.
