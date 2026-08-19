@@ -27,8 +27,8 @@ Stonebreak is a 3D voxel sandbox RPG in development by Sonar Arts.
 
 ## Related Projects
 
-- **Open Mason** - A companion 3D asset editor used to create the models, textures, and animations in Stonebreak.
+- **Open Mason** - A companion Engine Toolset used to make assets.
 
 ## Status
 
-Stonebreak is in active development. Some content, such as the magic school system, is planned but not yet implemented. Pages marked as planned note this where it applies.
+Stonebreak is in active development. Some content outlined in this wiki is planned but not yet implemented. Pages marked as planned note this where it applies.
