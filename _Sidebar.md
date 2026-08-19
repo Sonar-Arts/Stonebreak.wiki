@@ -5,6 +5,7 @@
 **World**
 
 - [Blocks](Blocks)
+- [Items](Items)
 - [Water](Water)
 - [Animals](Animals)
 
