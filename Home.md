@@ -1,6 +1,6 @@
 # Stonebreak Wiki
 
-Stonebreak is a 3D voxel sandbox RPG in development by Sonar Arts. It is inspired by Minecraft, Neverwinter Nights, and Dwarf Fortress. The world is procedurally generated and its blocks can be mined, placed, and rebuilt.
+Stonebreak is a 3D voxel sandbox RPG in development by Sonar Arts.
 
 ## In This Wiki
 
