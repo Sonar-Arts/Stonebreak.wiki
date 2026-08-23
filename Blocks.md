@@ -32,7 +32,7 @@ Each block in Stonebreak has the following properties:
 | Ice | `stonebreak:ice` | 21 | Yes | Yes | 2.0 | Yes | Transparent ice in snowy biomes |
 | Snow | `stonebreak:snow` | 22 | No | Yes | 0.1 | Yes | Layered snow (stackable up to 8) |
 | Gravel | `stonebreak:gravel` | 30 | Yes | Yes | 1.5 | No | Loose stone aggregate |
-| Clay | `stonebreak:clay` | 31 | Yes | Yes | 2.0 | No | Soft sediment found near water |
+| Clay | `stonebreak:clay` | 31 | Yes | Yes | 2.0 | No | Soft sediment found near water; drops 3–4 Clay Chunks when mined |
 | Sponge Block | `stonebreak:sponge` | 35 | Yes | Yes | 1.0 | No | Absorbent porous block |
 
 ### Stone Variants
@@ -45,6 +45,7 @@ Each block in Stonebreak has the following properties:
 | Sand Cobblestone | `stonebreak:sand_cobblestone` | 33 | Yes | Yes | 4.0 | No | Rough cut sandstone |
 | Red Sand Cobblestone | `stonebreak:red_sand_cobblestone` | 32 | Yes | Yes | 4.0 | No | Rough cut red sandstone |
 | Magma | `stonebreak:magma` | 12 | Yes | Yes | 10.0 | No | Hot igneous rock deep underground |
+| Stone Bricks | `stonebreak:stone_bricks` | 42 | Yes | Yes | 1.0 | No | Chiseled stone building block; mined fastest with a pickaxe |
 
 ### Ores
 
@@ -75,6 +76,7 @@ Each block in Stonebreak has the following properties:
 | Elm Wood Planks | `stonebreak:elm_wood_planks` | 27 | Yes | Yes | 3.0 | No | Crafted from Elm logs |
 | Furnace | `stonebreak:furnace` | 36 | Yes | Yes | 1.0 | No | Smelting and cooking station |
 | Oak Door | `stonebreak:oak_door` | 37 | Yes | Yes | 1.0 | No | Animated door |
+| Block of Bricks | `stonebreak:bricks_block` | 41 | Yes | Yes | 1.0 | No | Solid brick building block; mined fastest with a pickaxe |
 
 ### Stairs
 
@@ -85,6 +87,12 @@ Stairs face toward the player when placed. Their collision profile is stepped ra
 | Elm Stairs | `stonebreak:elm_stairs` | 38 | Yes | Yes | 1.0 | No | Elm wood stairs |
 | Oak Stairs | `stonebreak:oak_stairs` | 39 | Yes | Yes | 1.0 | No | Oak wood stairs |
 | Pine Stairs | `stonebreak:pine_stairs` | 40 | Yes | Yes | 1.0 | No | Pine wood stairs |
+
+### Light Sources
+
+| Block | Object ID | ID | Solid | Breakable | Hardness | Transparent | Description |
+|-------|-----------|----|-------|-----------|----------|-------------|-------------|
+| Torch | `stonebreak:torch_placed` | 43 | No | Yes | 1.0 | Yes | Placed by the torch item. No collision; sits on the ground or leans off a wall; emits a pulsing point light. Pops off when its support is removed and washes away in water. |
 
 ### Plants & Decorative
 
@@ -106,6 +114,7 @@ These blocks render faces behind them:
 - Snow (layered)
 - Rose, Dandelion, Wildgrass
 - Oak Door
+- Torch
 
 ### Partial-Height & Stackable
 

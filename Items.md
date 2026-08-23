@@ -28,12 +28,15 @@ Each item in Stonebreak has the following properties:
 
 | Item | Object ID | ID | Max Stack | Description |
 |------|-----------|----|-----------|-------------|
-| ![wooden pickaxe](Images/Items/wooden_pickaxe.png) Wooden Pickaxe | `stonebreak:wooden_pickaxe` | 1002 | 1 | Mines stone and ores. PNG-backed, no SBO yet. |
-| ![wooden axe](Images/Items/wooden_axe.png) Wooden Axe | `stonebreak:wooden_axe` | 1003 | 1 | Chops wood. Deals 4 damage. PNG-backed, no SBO yet. |
+| ![wooden pickaxe](Images/Items/wooden_pickaxe.png) Wooden Pickaxe | `stonebreak:wooden_pickaxe` | 1002 | 1 | Mines stone and ores. Wooden tier: mines matching materials 2× faster than hand. PNG-backed, no SBO yet. |
+| ![wooden axe](Images/Items/wooden_axe.png) Wooden Axe | `stonebreak:wooden_axe` | 1003 | 1 | Chops wood. Wooden tier: chops matching materials 2× faster than hand. Deals 4 damage. PNG-backed, no SBO yet. |
 | ![wooden shovel](Images/Items/wooden_shovel.png) Wooden Shovel | `stonebreak:wooden_shovel` | 1011 | 1 | Digs dirt and sand. |
 | ![stone shovel](Images/Items/stone_shovel.png) Stone Shovel | `stonebreak:stone_shovel` | 1008 | 1 | Digs faster than the wooden shovel. |
 | ![wooden bucket](Images/Items/wooden_bucket.png) Wooden Bucket | `stonebreak:wooden_bucket` | 1010 | 64 | Carries water. Two states: empty and water-filled. |
 | ![fishing rod](Images/Items/fishing_rod.png) Fishing Rod | `stonebreak:fishing_rod` | 1018 | 1 | Catches fish. Two states: cast and reeled in. |
+| ![stone pickaxe](Images/Items/stone_pickaxe.png) Stone Pickaxe | `stonebreak:stone_pickaxe` | 1029 | 1 | Mines stone and ores. Stone tier: mines matching materials 5× faster than hand. Deals 2 damage. SBO-backed. |
+| ![stone axe](Images/Items/stone_axe.png) Stone Axe | `stonebreak:stone_axe` | 1030 | 1 | Chops wood. Stone tier: chops matching materials 5× faster than hand. Deals 5 damage. SBO-backed. |
+| ![torch](Images/Items/torch.png) Torch | `stonebreak:torch` | 1028 | 64 | Placeable light source. Places a torch block on the ground or a wall that emits a pulsing point light. |
 
 ### Materials
 
@@ -44,6 +47,8 @@ Each item in Stonebreak has the following properties:
 | ![leather](Images/Items/leather.png) Leather | `stonebreak:leather` | 1000 | 64 | Dropped by cows. Used for crafting. |
 | ![feather](Images/Items/feather.png) Feather | `stonebreak:feather` | 1024 | 64 | Dropped by chickens and geese. Used for crafting. |
 | ![snowball](Images/Items/snowball.png) Snowball | `stonebreak:snowball` | 1007 | 16 | Packed snow that can be thrown. |
+| ![brick](Images/Items/brick.png) Brick | `stonebreak:brick` | 1026 | 32 | Smelted from Clay Chunks in a furnace. Building material. |
+| ![clay chunk](Images/Items/clay_chunk.png) Clay Chunk | `stonebreak:clay_chunk` | 1027 | 64 | Dropped by Clay blocks (3–4 per block). Smelts into Brick. |
 
 ### Food
 
@@ -52,8 +57,15 @@ Each item in Stonebreak has the following properties:
 | ![banana](Images/Items/banana.png) Banana | `stonebreak:banana` | 1017 | 64 | Restores 4 health. |
 | ![bass](Images/Items/bass.png) Bass | `stonebreak:bass` | 1025 | 64 | A fish caught with the fishing rod. |
 
+## Mining Speed
+
+Mining speed is decided by the tool you hold breaking a matching material:
+
+- **Kind** — pickaxes match stone-family blocks (stone, cobblestone, sandstone, ores, brick, stone bricks, furnace, crystal, magma, ice); axes match wood-family blocks (logs, planks, stairs, workbench, door).
+- **Tier** — wooden tools break matching materials **2×** faster than hand; stone tools break them **5×** faster. A non-matching tool breaks at full hardness.
+
 ## Notes
 
 - Item categories come from each SBO's `gameProperties`. The category field currently labels most non-food items as tools, including some you would expect to be materials (Leather, Feather) and the Snowball.
-- Stick, Wooden Pickaxe, and Wooden Axe are still PNG-backed and keep hardcoded IDs. Their SBO files exist but are not loaded.
+- Stick, Wooden Pickaxe, and Wooden Axe are still PNG-backed and keep hardcoded IDs (1001/1002/1003). Their SBO files exist but are not loaded. The newer Stone Pickaxe and Stone Axe are fully SBO-backed with their own icons.
 - The wooden bucket, fishing rod, and bow use item states. The bucket switches between empty and water-filled, the rod between cast and reeled in, and the bow between four draw levels.
