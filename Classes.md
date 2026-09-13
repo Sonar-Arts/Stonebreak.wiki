@@ -1,3 +1,5 @@
+WIP: All contents on this page will be changed at some point. Also needs a good review to make it look nicer...
+
 # Berserker
 *Pure STR - The longer the fight, the more dangerous he becomes.*
 
